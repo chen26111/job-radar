@@ -1,37 +1,37 @@
 {
   "wd-pfizer": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-27T08:55:10.045545+00:00",
-    "last_error": "RuntimeError: workday 探针失败 pfizer.wd1.myworkdayjobs.com/pfizer/PfizerCareers: Expecting value: line 1 column 1 (char 0)",
-    "last_count": 299,
+    "last_success_at": "2026-11-29T07:49:09.613115+00:00",
+    "last_error": "",
+    "last_count": 301,
     "peak_count": 322,
     "alert": ""
   },
   "wd-statestreet": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-27T08:55:14.462740+00:00",
-    "last_error": "RuntimeError: workday 探针失败 statestreet.wd1.myworkdayjobs.com/statestreet/Global: Expecting value: line 1 column 1 (char 0)",
+    "last_success_at": "2026-11-29T07:49:12.862416+00:00",
+    "last_error": "",
     "last_count": 81,
     "peak_count": 141,
     "alert": ""
   },
   "wd-ringcentral": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-27T08:55:18.855175+00:00",
-    "last_error": "RuntimeError: workday 探针失败 ringcentral.wd1.myworkdayjobs.com/ringcentral/RingCentral_Careers: Expecting value: line 1 column 1 (char 0)",
+    "last_success_at": "2026-11-29T07:49:16.652478+00:00",
+    "last_error": "",
     "last_count": 1,
     "peak_count": 1,
     "alert": ""
   },
   "wd-amat": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-27T08:55:46.336712+00:00",
-    "last_error": "RuntimeError: workday 探针失败 amat.wd1.myworkdayjobs.com/amat/External: Expecting value: line 1 column 1 (char 0)",
-    "last_count": 162,
+    "last_success_at": "2026-11-29T07:49:38.308504+00:00",
+    "last_error": "",
+    "last_count": 156,
     "peak_count": 168,
     "alert": ""
   },
@@ -81,11 +81,11 @@
     "alert": ""
   },
   "wd-astrazeneca": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-27T09:00:09.330417+00:00",
-    "last_error": "RuntimeError: workday 探针失败 astrazeneca.wd3.myworkdayjobs.com/astrazeneca/Careers: Expecting value: line 1 column 1 (char 0)",
-    "last_count": 583,
+    "last_success_at": "2026-11-29T07:54:03.328910+00:00",
+    "last_error": "",
+    "last_count": 571,
     "peak_count": 636,
     "alert": ""
   },
@@ -99,10 +99,10 @@
     "alert": ""
   },
   "wd-zoom": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-27T08:55:30.202091+00:00",
-    "last_error": "RuntimeError: workday 探针失败 zoom.wd5.myworkdayjobs.com/zoom/Zoom: Expecting value: line 1 column 1 (char 0)",
+    "last_success_at": "2026-11-29T07:49:27.477540+00:00",
+    "last_error": "",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -110,7 +110,7 @@
   "cn-netease": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-28T08:15:54.844014+00:00",
+    "last_success_at": "2026-11-29T07:50:50.175569+00:00",
     "last_error": "",
     "last_count": 571,
     "peak_count": 591,
@@ -119,16 +119,16 @@
   "cn-bytedance": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-28T08:17:19.325401+00:00",
+    "last_success_at": "2026-11-29T07:52:14.354852+00:00",
     "last_error": "",
-    "last_count": 709,
+    "last_count": 711,
     "peak_count": 729,
     "alert": ""
   },
   "cn-tencent": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-28T08:17:50.583207+00:00",
+    "last_success_at": "2026-11-29T07:52:43.326945+00:00",
     "last_error": "",
     "last_count": 493,
     "peak_count": 526,
@@ -137,7 +137,7 @@
   "cn-meituan": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-28T08:18:06.889165+00:00",
+    "last_success_at": "2026-11-29T07:52:59.477001+00:00",
     "last_error": "",
     "last_count": 200,
     "peak_count": 200,
@@ -146,7 +146,7 @@
   "cn-jd": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-28T08:18:33.561418+00:00",
+    "last_success_at": "2026-11-29T07:53:24.033020+00:00",
     "last_error": "",
     "last_count": 10,
     "peak_count": 10,
