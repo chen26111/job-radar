@@ -2,25 +2,25 @@
   "wd-pfizer": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:50:20.425713+00:00",
+    "last_success_at": "2026-12-01T16:25:02.516569+00:00",
     "last_error": "",
-    "last_count": 278,
+    "last_count": 270,
     "peak_count": 322,
     "alert": ""
   },
   "wd-statestreet": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:50:25.007815+00:00",
+    "last_success_at": "2026-12-01T16:25:07.329541+00:00",
     "last_error": "",
-    "last_count": 113,
+    "last_count": 104,
     "peak_count": 141,
     "alert": ""
   },
   "wd-ringcentral": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:50:29.379396+00:00",
+    "last_success_at": "2026-12-01T16:25:11.992293+00:00",
     "last_error": "",
     "last_count": 1,
     "peak_count": 1,
@@ -29,7 +29,7 @@
   "wd-amat": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:50:52.617485+00:00",
+    "last_success_at": "2026-12-01T16:25:54.253436+00:00",
     "last_error": "",
     "last_count": 154,
     "peak_count": 168,
@@ -83,9 +83,9 @@
   "wd-astrazeneca": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:55:08.886968+00:00",
+    "last_success_at": "2026-12-01T16:30:52.508700+00:00",
     "last_error": "",
-    "last_count": 508,
+    "last_count": 514,
     "peak_count": 636,
     "alert": ""
   },
@@ -101,7 +101,7 @@
   "wd-zoom": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:50:38.779886+00:00",
+    "last_success_at": "2026-12-01T16:25:25.264995+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
@@ -110,34 +110,34 @@
   "cn-netease": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:52:00.583137+00:00",
+    "last_success_at": "2026-12-01T16:27:06.603817+00:00",
     "last_error": "",
-    "last_count": 577,
+    "last_count": 575,
     "peak_count": 591,
     "alert": ""
   },
   "cn-bytedance": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:53:22.514861+00:00",
+    "last_success_at": "2026-12-01T16:28:44.232585+00:00",
     "last_error": "",
-    "last_count": 712,
+    "last_count": 711,
     "peak_count": 729,
     "alert": ""
   },
   "cn-tencent": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:53:45.941467+00:00",
+    "last_success_at": "2026-12-01T16:29:14.311749+00:00",
     "last_error": "",
-    "last_count": 497,
+    "last_count": 502,
     "peak_count": 526,
     "alert": ""
   },
   "cn-meituan": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:54:02.668306+00:00",
+    "last_success_at": "2026-12-01T16:29:29.641250+00:00",
     "last_error": "",
     "last_count": 200,
     "peak_count": 200,
@@ -146,7 +146,7 @@
   "cn-jd": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-11-30T08:54:17.138700+00:00",
+    "last_success_at": "2026-12-01T16:29:55.282528+00:00",
     "last_error": "",
     "last_count": 10,
     "peak_count": 10,
