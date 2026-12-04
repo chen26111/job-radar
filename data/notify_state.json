@@ -700,8 +700,22 @@
       "company": "网易",
       "title": "AI动效设计实习生",
       "source_id": "cn-netease"
+    },
+    "e53057a057faa8f5": {
+      "pushed_at": "2026-12-04T01:25:48.205491+00:00",
+      "first_seen": "2026-12-04T01:19:12.464229+00:00",
+      "company": "网易",
+      "title": "资深产品经理（场景产品）",
+      "source_id": "cn-netease"
+    },
+    "cfe65812b25f7d7e": {
+      "pushed_at": "2026-12-04T01:25:48.205491+00:00",
+      "first_seen": "2026-12-04T01:19:12.464229+00:00",
+      "company": "网易",
+      "title": "资深增长产品经理（人群增长）",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-02T21:58:02.351483+00:00",
-  "last_marked_count": 5
+  "last_marked_at": "2026-12-04T01:25:48.205491+00:00",
+  "last_marked_count": 2
 }
