@@ -714,8 +714,15 @@
       "company": "网易",
       "title": "资深增长产品经理（人群增长）",
       "source_id": "cn-netease"
+    },
+    "56407587c3774f03": {
+      "pushed_at": "2026-12-05T08:15:58.887684+00:00",
+      "first_seen": "2026-12-05T08:12:27.297168+00:00",
+      "company": "网易",
+      "title": "资深ui设计师（在研）",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-04T01:25:48.205491+00:00",
-  "last_marked_count": 2
+  "last_marked_at": "2026-12-05T08:15:58.887684+00:00",
+  "last_marked_count": 1
 }
