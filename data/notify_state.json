@@ -721,8 +721,22 @@
       "company": "网易",
       "title": "资深ui设计师（在研）",
       "source_id": "cn-netease"
+    },
+    "7564ccee78f78466": {
+      "pushed_at": "2026-12-09T11:57:15.052403+00:00",
+      "first_seen": "2026-12-09T11:49:45.224506+00:00",
+      "company": "网易",
+      "title": "资深用户体验设计师",
+      "source_id": "cn-netease"
+    },
+    "75f7f7540a91cf38": {
+      "pushed_at": "2026-12-09T11:57:15.052403+00:00",
+      "first_seen": "2026-12-09T11:49:45.224506+00:00",
+      "company": "网易",
+      "title": "产品经理（浏览器）",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-05T08:15:58.887684+00:00",
-  "last_marked_count": 1
+  "last_marked_at": "2026-12-09T11:57:15.052403+00:00",
+  "last_marked_count": 2
 }
