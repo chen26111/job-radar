@@ -735,8 +735,36 @@
       "company": "网易",
       "title": "产品经理（浏览器）",
       "source_id": "cn-netease"
+    },
+    "edb3925a1c2de1b6": {
+      "pushed_at": "2026-12-15T19:50:45.375331+00:00",
+      "first_seen": "2026-12-15T19:43:59.723633+00:00",
+      "company": "网易",
+      "title": "资深产品策划（核算域）",
+      "source_id": "cn-netease"
+    },
+    "e425322b9f32d6cc": {
+      "pushed_at": "2026-12-15T19:50:45.375331+00:00",
+      "first_seen": "2026-12-15T19:43:59.723633+00:00",
+      "company": "网易",
+      "title": "AI产品策划（游戏研发效能方向）-杭州",
+      "source_id": "cn-netease"
+    },
+    "753a631535532781": {
+      "pushed_at": "2026-12-15T19:50:45.375331+00:00",
+      "first_seen": "2026-12-15T19:43:59.723633+00:00",
+      "company": "网易",
+      "title": "产品经理（跨境浏览器）",
+      "source_id": "cn-netease"
+    },
+    "d93f2f3eb1c1027d": {
+      "pushed_at": "2026-12-15T19:50:45.375331+00:00",
+      "first_seen": "2026-12-15T19:43:59.723633+00:00",
+      "company": "网易",
+      "title": "高级增长产品策划",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-09T11:57:15.052403+00:00",
-  "last_marked_count": 2
+  "last_marked_at": "2026-12-15T19:50:45.375331+00:00",
+  "last_marked_count": 4
 }
