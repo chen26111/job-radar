@@ -777,8 +777,15 @@
       "company": "网易",
       "title": "资深产品策划（MPC）",
       "source_id": "cn-netease"
+    },
+    "08b253b2e86809a9": {
+      "pushed_at": "2026-12-21T06:07:23.964625+00:00",
+      "first_seen": "2026-12-21T06:00:27.642884+00:00",
+      "company": "网易",
+      "title": "易盾-AI业务风控商业化产品经理",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-16T12:00:30.501030+00:00",
-  "last_marked_count": 2
+  "last_marked_at": "2026-12-21T06:07:23.964625+00:00",
+  "last_marked_count": 1
 }
