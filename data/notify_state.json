@@ -819,8 +819,15 @@
       "company": "网易",
       "title": "产品经理（Chinasource）",
       "source_id": "cn-netease"
+    },
+    "674cd340eadb2a66": {
+      "pushed_at": "2026-12-24T06:39:46.704618+00:00",
+      "first_seen": "2026-12-24T06:32:25.943801+00:00",
+      "company": "字节跳动",
+      "title": "高级用户研究专家（官网与AI云产品方向） - 创造力服务平台",
+      "source_id": "cn-bytedance"
     }
   },
-  "last_marked_at": "2026-12-23T06:29:36.028068+00:00",
-  "last_marked_count": 2
+  "last_marked_at": "2026-12-24T06:39:46.704618+00:00",
+  "last_marked_count": 1
 }
