@@ -826,8 +826,15 @@
       "company": "字节跳动",
       "title": "高级用户研究专家（官网与AI云产品方向） - 创造力服务平台",
       "source_id": "cn-bytedance"
+    },
+    "e4c944a2f046c57c": {
+      "pushed_at": "2026-12-28T07:17:14.523004+00:00",
+      "first_seen": "2026-12-28T07:10:18.519905+00:00",
+      "company": "网易",
+      "title": "资深搜索产品经理",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-24T06:39:46.704618+00:00",
+  "last_marked_at": "2026-12-28T07:17:14.523004+00:00",
   "last_marked_count": 1
 }
