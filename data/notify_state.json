@@ -847,8 +847,22 @@
       "company": "网易",
       "title": "游戏宣发动效设计师（暴雪）",
       "source_id": "cn-netease"
+    },
+    "26ab3dd79ca1c38a": {
+      "pushed_at": "2026-12-31T07:07:30.269525+00:00",
+      "first_seen": "2026-12-31T07:01:17.138382+00:00",
+      "company": "网易",
+      "title": "游戏品牌创意视觉设计师（海外）",
+      "source_id": "cn-netease"
+    },
+    "e7c7c40a97809905": {
+      "pushed_at": "2026-12-31T07:07:30.269525+00:00",
+      "first_seen": "2026-12-31T07:01:17.138382+00:00",
+      "company": "网易",
+      "title": "资深AI产品策划（企业级 Agent 平台）",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-30T07:07:40.336691+00:00",
-  "last_marked_count": 1
+  "last_marked_at": "2026-12-31T07:07:30.269525+00:00",
+  "last_marked_count": 2
 }
